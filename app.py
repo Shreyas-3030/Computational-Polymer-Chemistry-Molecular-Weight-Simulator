@@ -126,13 +126,36 @@ def inject_custom_styles() -> None:
             padding-bottom: 3rem;
             max-width: 1320px;
         }
+        .lab-header-meta {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin-bottom: 0.25rem;
+        }
         .lab-eyebrow {
             font-size: 0.75rem;
             font-weight: 600;
             letter-spacing: 0.09em;
             text-transform: uppercase;
             color: #64748B;
-            margin-bottom: 0.25rem;
+        }
+        .lab-author-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: #334155;
+            background-color: var(--secondary-background-color, #FFFFFF);
+            border: 1px solid rgba(148, 163, 184, 0.4);
+            border-radius: 999px;
+            padding: 0.22rem 0.75rem;
+        }
+        .lab-author-badge strong {
+            color: #1D4ED8;
+            font-weight: 600;
         }
         .lab-subtitle {
             font-size: 0.98rem;
@@ -673,7 +696,12 @@ def main() -> None:
 
     # --- Page Header ---
     st.markdown(
-        '<div class="lab-eyebrow">First-Year Engineering Chemistry · Computational Lab</div>',
+        """
+        <div class="lab-header-meta">
+            <div class="lab-eyebrow">First-Year Engineering Chemistry · Computational Lab</div>
+            <div class="lab-author-badge">Lead Developer · <strong>Shreyas Deore</strong></div>
+        </div>
+        """,
         unsafe_allow_html=True,
     )
     st.title("Computational Polymer Chemistry & Molecular Weight Simulator")

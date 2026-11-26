@@ -1,5 +1,7 @@
 # Computational Polymer Chemistry & Molecular Weight Simulator
 
+**Lead Developer:** Shreyas Deore
+
 An interactive **First-Year Engineering Chemistry** Streamlit web application for exploring polymerization kinetics, molecular weight distributions, polydispersity, and 3D polymer chain conformations.
 
 ---
